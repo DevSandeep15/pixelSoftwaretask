@@ -201,7 +201,6 @@ const DashboardScreen = () => {
         style={StyleSheet.absoluteFill}
       />
 
-      {/* White backdrop that moves up to cover the gradient on collapse */}
       <Animated.View style={[StyleSheet.absoluteFill, styles.whiteBackdrop, { top: backdropTop }]} />
 
       <Animated.View style={[styles.header, { height: headerHeight }]}>
